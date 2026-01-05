@@ -1,0 +1,66 @@
+.movieSection {
+	display: flex;
+	flex-direction: row;
+	width: 900px;
+	height: 150px;
+	margin: 2.5rem 0px;
+}
+
+.movieImg {
+	width: 100px;
+	height: 150px;
+	object-fit: scale-down;
+	margin-right: 1.5rem;
+}
+
+.movieDetails {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: start;
+}
+
+.primaryDetailsDiv {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	margin-bottom: 1rem;
+	gap: 0.5rem;
+}
+
+.primaryDetailsDiv h3 {
+	margin: 0;
+	font-size: 18px;
+}
+
+.starIcon {
+	color: gold;
+}
+
+.secondaryDetailsDiv {
+	display: flex;
+	flex-direction: row;
+	list-style: none;
+	margin: 0px;
+	padding: 0px;
+	gap: 1rem;
+	font-size: 12px;
+	align-items: center;
+}
+
+.wishlistButton {
+	display: flex;
+	flex-direction: row;
+	gap: 0.25rem;
+	justify-content: center;
+	align-items: center;
+	border: none;
+	background-color: transparent;
+	cursor: pointer;
+}
+
+.rating {
+	display: flex;
+	flex-direction: row;
+	gap: 0.25rem;
+}
